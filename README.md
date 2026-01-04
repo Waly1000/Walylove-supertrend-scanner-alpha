@@ -1,0 +1,1 @@
+# Walylove-supertrend-scanner-alpha
